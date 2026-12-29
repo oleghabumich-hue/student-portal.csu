@@ -1,0 +1,239 @@
+<!DOCTYPE html> <html lang=ru><!--
+ Page saved with SingleFile 
+ url: https://oleghabumich-hue.github.io/student-portalcsu/ 
+ saved date: Tue Dec 29 2026 17:42:08 GMT+0500 (Екатеринбург, стандартное время)
+--><meta charset=utf-8>
+<meta name=csrf-token-name content=csrftoken>
+<meta name=csrf-token-value content=18f42f19f5f19958ee121e2a78f8ab11692c0f823b18f09bc63118e7cb0ebcfd88a0eb80859fdf59>
+<meta name=hmac-token-name content=Ajax-Token>
+<meta name=viewport content="width=device-width, initial-scale=1">
+<title>
+ Личный кабинет ЧелГУ </title>
+<style>/*!
+ * Bootstrap v4.6.2 (https://getbootstrap.com/)
+ * Copyright 2011-2022 The Bootstrap Authors
+ * Copyright 2011-2022 Twitter, Inc.
+ * Licensed under MIT (https://github.com/twbs/bootstrap/blob/main/LICENSE)
+ */:root{--white:#fff;--light:#f8f9fa;--dark:#343a40}*,*::before,*::after{box-sizing:border-box}html{font-family:sans-serif;line-height:1.15;-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:rgba(0,0,0,0)}footer,nav{display:block}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans","Liberation Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji";font-weight:400;line-height:1.5;text-align:left}[tabindex="-1"]:focus:not(:focus-visible){outline:0!important}h3,h4{margin-top:0}p{margin-top:0;margin-bottom:1rem}ul{margin-top:0}ul ul{margin-bottom:0}strong{font-weight:bolder}a{color:#007bff;text-decoration:none;background-color:transparent}a:hover{color:#0056b3;text-decoration:underline}table{border-collapse:collapse}th{text-align:inherit;text-align:-webkit-match-parent}button:focus:not(:focus-visible){outline:0}button{margin:0;font-family:inherit}button{overflow:visible}button{text-transform:none}[role="button"]{cursor:pointer}button,[type="button"]{-webkit-appearance:button}button:not(:disabled),[type="button"]:not(:disabled),[type="reset"]:not(:disabled),[type="submit"]:not(:disabled){cursor:pointer}button::-moz-focus-inner,[type="button"]::-moz-focus-inner,[type="reset"]::-moz-focus-inner,[type="submit"]::-moz-focus-inner{padding:0;border-style:none}[type="number"]::-webkit-inner-spin-button,[type="number"]::-webkit-outer-spin-button{height:auto}[type="search"]::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{font:inherit;-webkit-appearance:button}h3,h4{margin-bottom:0.5rem;font-weight:500;line-height:1.2}h3{font-size:1.75rem}h4{font-size:1.5rem}.container{width:100%;padding-right:15px;padding-left:15px;margin-right:auto;margin-left:auto}@media (min-width:576px){.container{max-width:540px}}@media (min-width:768px){.container{max-width:720px}}@media (min-width:992px){.container{max-width:960px}}@media (min-width:1200px){.container{max-width:1140px}}.col-12{position:relative;width:100%;padding-right:15px;padding-left:15px}.col-12{-ms-flex:0 0 100%;flex:0 0 100%;max-width:100%}.table{width:100%;color:#212529}.table th,.table td{vertical-align:top;border-top:1px solid #dee2e6}.table thead th{vertical-align:bottom;border-bottom:2px solid #dee2e6}.table-sm th,.table-sm td{padding:0.3rem}.table-bordered th,.table-bordered td{border:1px solid #dee2e6}.table-bordered thead th{border-bottom-width:2px}.table-hover tbody tr:hover{color:#212529;background-color:rgba(0,0,0,0.075)}.table .thead-light th{color:#495057;background-color:#e9ecef;border-color:#dee2e6}.table-responsive{display:block;width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}.table-responsive>.table-bordered{border:0}.form-control::-ms-expand{background-color:transparent;border:0}.form-control:-ms-input-placeholder{color:#6c757d;opacity:1}.form-control::-ms-input-placeholder{color:#6c757d;opacity:1}select.form-control:focus::-ms-value{color:#495057;background-color:#fff}.was-validated .custom-control-input:valid:focus:not(:checked)~.custom-control-label::before,.custom-control-input.is-valid:focus:not(:checked)~.custom-control-label::before{border-color:#28a745}.was-validated .custom-control-input:invalid:focus:not(:checked)~.custom-control-label::before,.custom-control-input.is-invalid:focus:not(:checked)~.custom-control-label::before{border-color:#dc3545}.btn:not(:disabled):not(.disabled){cursor:pointer}.btn-primary:not(:disabled):not(.disabled):active,.btn-primary:not(:disabled):not(.disabled).active{color:#fff;background-color:#0062cc;border-color:#005cbf}.btn-primary:not(:disabled):not(.disabled):active:focus,.btn-primary:not(:disabled):not(.disabled).active:focus{box-shadow:0 0 0 0.2rem rgba(38,143,255,0.5)}.btn-secondary:not(:disabled):not(.disabled):active,.btn-secondary:not(:disabled):not(.disabled).active{color:#fff;background-color:#545b62;border-color:#4e555b}.btn-secondary:not(:disabled):not(.disabled):active:focus,.btn-secondary:not(:disabled):not(.disabled).active:focus{box-shadow:0 0 0 0.2rem rgba(130,138,145,0.5)}.btn-success:not(:disabled):not(.disabled):active,.btn-success:not(:disabled):not(.disabled).active{color:#fff;background-color:#1e7e34;border-color:#1c7430}.btn-success:not(:disabled):not(.disabled):active:focus,.btn-success:not(:disabled):not(.disabled).active:focus{box-shadow:0 0 0 0.2rem rgba(72,180,97,0.5)}.btn-info:not(:disabled):not(.disabled):active,.btn-info:not(:disabled):not(.disabled).active{color:#fff;background-color:#117a8b;border-color:#10707f}.btn-info:not(:disabled):not(.disabled):active:focus,.btn-info:not(:disabled):not(.disabled).active:focus{box-shadow:0 0 0 0.2rem rgba(58,176,195,0.5)}.btn-warning:not(:disabled):not(.disabled):active,.btn-warning:not(:disabled):not(.disabled).active{color:#212529;background-color:#d39e00;border-color:#c69500}.btn-warning:not(:disabled):not(.disabled):active:focus,.btn-warning:not(:disabled):not(.disabled).active:focus{box-shadow:0 0 0 0.2rem rgba(222,170,12,0.5)}.btn-danger:not(:disabled):not(.disabled):active,.btn-danger:not(:disabled):not(.disabled).active{color:#fff;background-color:#bd2130;border-color:#b21f2d}.btn-danger:not(:disabled):not(.disabled):active:focus,.btn-danger:not(:disabled):not(.disabled).active:focus{box-shadow:0 0 0 0.2rem rgba(225,83,97,0.5)}.btn-light:not(:disabled):not(.disabled):active,.btn-light:not(:disabled):not(.disabled).active{color:#212529;background-color:#dae0e5;border-color:#d3d9df}.btn-light:not(:disabled):not(.disabled):active:focus,.btn-light:not(:disabled):not(.disabled).active:focus{box-shadow:0 0 0 0.2rem rgba(216,217,219,0.5)}.btn-dark:not(:disabled):not(.disabled):active,.btn-dark:not(:disabled):not(.disabled).active{color:#fff;background-color:#1d2124;border-color:#171a1d}.btn-dark:not(:disabled):not(.disabled):active:focus,.btn-dark:not(:disabled):not(.disabled).active:focus{box-shadow:0 0 0 0.2rem rgba(82,88,93,0.5)}.btn-outline-primary:not(:disabled):not(.disabled):active,.btn-outline-primary:not(:disabled):not(.disabled).active{color:#fff;background-color:#007bff;border-color:#007bff}.btn-outline-primary:not(:disabled):not(.disabled):active:focus,.btn-outline-primary:not(:disabled):not(.disabled).active:focus{box-shadow:0 0 0 0.2rem rgba(0,123,255,0.5)}.btn-outline-secondary:not(:disabled):not(.disabled):active,.btn-outline-secondary:not(:disabled):not(.disabled).active{color:#fff;background-color:#6c757d;border-color:#6c757d}.btn-outline-secondary:not(:disabled):not(.disabled):active:focus,.btn-outline-secondary:not(:disabled):not(.disabled).active:focus{box-shadow:0 0 0 0.2rem rgba(108,117,125,0.5)}.btn-outline-success:not(:disabled):not(.disabled):active,.btn-outline-success:not(:disabled):not(.disabled).active{color:#fff;background-color:#28a745;border-color:#28a745}.btn-outline-success:not(:disabled):not(.disabled):active:focus,.btn-outline-success:not(:disabled):not(.disabled).active:focus{box-shadow:0 0 0 0.2rem rgba(40,167,69,0.5)}.btn-outline-info:not(:disabled):not(.disabled):active,.btn-outline-info:not(:disabled):not(.disabled).active{color:#fff;background-color:#17a2b8;border-color:#17a2b8}.btn-outline-info:not(:disabled):not(.disabled):active:focus,.btn-outline-info:not(:disabled):not(.disabled).active:focus{box-shadow:0 0 0 0.2rem rgba(23,162,184,0.5)}.btn-outline-warning:not(:disabled):not(.disabled):active,.btn-outline-warning:not(:disabled):not(.disabled).active{color:#212529;background-color:#ffc107;border-color:#ffc107}.btn-outline-warning:not(:disabled):not(.disabled):active:focus,.btn-outline-warning:not(:disabled):not(.disabled).active:focus{box-shadow:0 0 0 0.2rem rgba(255,193,7,0.5)}.btn-outline-danger:not(:disabled):not(.disabled):active,.btn-outline-danger:not(:disabled):not(.disabled).active{color:#fff;background-color:#dc3545;border-color:#dc3545}.btn-outline-danger:not(:disabled):not(.disabled):active:focus,.btn-outline-danger:not(:disabled):not(.disabled).active:focus{box-shadow:0 0 0 0.2rem rgba(220,53,69,0.5)}.btn-outline-light:not(:disabled):not(.disabled):active,.btn-outline-light:not(:disabled):not(.disabled).active{color:#212529;background-color:#f8f9fa;border-color:#f8f9fa}.btn-outline-light:not(:disabled):not(.disabled):active:focus,.btn-outline-light:not(:disabled):not(.disabled).active:focus{box-shadow:0 0 0 0.2rem rgba(248,249,250,0.5)}.btn-outline-dark:not(:disabled):not(.disabled):active,.btn-outline-dark:not(:disabled):not(.disabled).active{color:#fff;background-color:#343a40;border-color:#343a40}.btn-outline-dark:not(:disabled):not(.disabled):active:focus,.btn-outline-dark:not(:disabled):not(.disabled).active:focus{box-shadow:0 0 0 0.2rem rgba(52,58,64,0.5)}.fade{transition:opacity 0.15s linear}@media (prefers-reduced-motion:reduce){.fade{transition:none}}.fade:not(.show){opacity:0}.collapse:not(.show){display:none}.dropdown{position:relative}.dropdown-toggle{white-space:nowrap}.dropdown-toggle::after{display:inline-block;margin-left:0.255em;vertical-align:0.255em;content:"";border-top:0.3em solid;border-right:0.3em solid transparent;border-bottom:0;border-left:0.3em solid transparent}.dropdown-menu{top:100%;left:0;z-index:1000;min-width:10rem;padding:0.5rem 0;margin:0.125rem 0 0;color:#212529;background-clip:padding-box;border-radius:0.25rem}.dropdown-divider{height:0;margin:0.5rem 0;overflow:hidden;border-top:1px solid #e9ecef}.custom-control-input:focus:not(:checked)~.custom-control-label::before{border-color:#80bdff}.custom-control-input:not(:disabled):active~.custom-control-label::before{color:#fff;background-color:#b3d7ff;border-color:#b3d7ff}.custom-select:focus::-ms-value{color:#495057;background-color:#fff}.custom-select::-ms-expand{display:none}.custom-range:focus::-webkit-slider-thumb{box-shadow:0 0 0 1px #fff,0 0 0 0.2rem rgba(0,123,255,0.25)}.custom-range:focus::-ms-thumb{box-shadow:0 0 0 1px #fff,0 0 0 0.2rem rgba(0,123,255,0.25)}.custom-range::-moz-focus-outer{border:0}.custom-range::-webkit-slider-thumb{width:1rem;height:1rem;margin-top:-0.25rem;background-color:#007bff;border:0;border-radius:1rem;-webkit-transition:background-color 0.15s ease-in-out,border-color 0.15s ease-in-out,box-shadow 0.15s ease-in-out;transition:background-color 0.15s ease-in-out,border-color 0.15s ease-in-out,box-shadow 0.15s ease-in-out;-webkit-appearance:none;appearance:none}@media (prefers-reduced-motion:reduce){.custom-range::-webkit-slider-thumb{-webkit-transition:none;transition:none}}.custom-range::-webkit-slider-thumb:active{background-color:#b3d7ff}.custom-range::-webkit-slider-runnable-track{width:100%;height:0.5rem;color:transparent;cursor:pointer;background-color:#dee2e6;border-color:transparent;border-radius:1rem}.custom-range::-ms-thumb{width:1rem;height:1rem;margin-top:0;margin-right:0.2rem;margin-left:0.2rem;background-color:#007bff;border:0;border-radius:1rem;-ms-transition:background-color 0.15s ease-in-out,border-color 0.15s ease-in-out,box-shadow 0.15s ease-in-out;transition:background-color 0.15s ease-in-out,border-color 0.15s ease-in-out,box-shadow 0.15s ease-in-out;appearance:none}@media (prefers-reduced-motion:reduce){.custom-range::-ms-thumb{-ms-transition:none;transition:none}}.custom-range::-ms-thumb:active{background-color:#b3d7ff}.custom-range::-ms-track{width:100%;height:0.5rem;color:transparent;cursor:pointer;background-color:transparent;border-color:transparent;border-width:0.5rem}.custom-range::-ms-fill-lower{background-color:#dee2e6;border-radius:1rem}.custom-range::-ms-fill-upper{margin-right:15px;background-color:#dee2e6;border-radius:1rem}.custom-range:disabled::-webkit-slider-thumb{background-color:#adb5bd}.custom-range:disabled::-webkit-slider-runnable-track{cursor:default}.custom-range:disabled::-ms-thumb{background-color:#adb5bd}.nav{display:flex;-ms-flex-wrap:wrap;flex-wrap:wrap;padding-left:0;margin-bottom:0;list-style:none}.nav-link{display:block;padding:0.5rem 1rem}.nav-link:hover,.nav-link:focus{text-decoration:none}.nav-tabs{border-bottom:1px solid #dee2e6}.nav-tabs .nav-link{margin-bottom:-1px;background-color:transparent;border:1px solid transparent;border-top-left-radius:0.25rem;border-top-right-radius:0.25rem}.nav-tabs .nav-link:hover,.nav-tabs .nav-link:focus{isolation:isolate;border-color:#e9ecef #e9ecef #dee2e6}.nav-tabs .nav-link.active{color:#495057;background-color:#fff;border-color:#dee2e6 #dee2e6 #fff}.tab-content>.active{display:block}.navbar{position:relative;display:flex;-ms-flex-wrap:wrap;flex-wrap:wrap;-ms-flex-align:center;align-items:center;-ms-flex-pack:justify;justify-content:space-between;padding:0.5rem 1rem}.navbar-brand{display:inline-block;padding-top:0.3125rem;padding-bottom:0.3125rem;margin-right:1rem;line-height:inherit;white-space:nowrap}.navbar-brand:hover,.navbar-brand:focus{text-decoration:none}.navbar-nav{display:flex;-ms-flex-direction:column;flex-direction:column;padding-left:0;margin-bottom:0;list-style:none}.navbar-nav .nav-link{padding-right:0;padding-left:0}.navbar-nav .dropdown-menu{position:static;float:none}.navbar-collapse{-ms-flex-preferred-size:100%;flex-basis:100%;-ms-flex-positive:1;flex-grow:1;-ms-flex-align:center;align-items:center}.navbar-toggler{padding:0.25rem 0.75rem;font-size:1.25rem;line-height:1;background-color:transparent;border:1px solid transparent;border-radius:0.25rem}.navbar-toggler:hover,.navbar-toggler:focus{text-decoration:none}@media (min-width:768px){.navbar-expand-md{-ms-flex-flow:row nowrap;flex-flow:row nowrap;-ms-flex-pack:start;justify-content:flex-start}.navbar-expand-md .navbar-nav{-ms-flex-direction:row;flex-direction:row}.navbar-expand-md .navbar-nav .dropdown-menu{position:absolute}.navbar-expand-md .navbar-nav .nav-link{padding-right:0.5rem;padding-left:0.5rem}.navbar-expand-md .navbar-collapse{display:flex!important;-ms-flex-preferred-size:auto;flex-basis:auto}.navbar-expand-md .navbar-toggler{display:none}}.navbar-light .navbar-brand:hover,.navbar-light .navbar-brand:focus{color:rgba(0,0,0,0.9)}.navbar-light .navbar-nav .nav-link:hover,.navbar-light .navbar-nav .nav-link:focus{color:rgba(0,0,0,0.7)}.navbar-light .navbar-toggler{color:rgba(0,0,0,0.5);border-color:rgba(0,0,0,0.1)}@-webkit-keyframes progress-bar-stripes{from{background-position:1rem 0}to{background-position:0 0}}@keyframes progress-bar-stripes{from{background-position:1rem 0}to{background-position:0 0}}.close:not(:disabled):not(.disabled):hover,.close:not(:disabled):not(.disabled):focus{opacity:.75}@-webkit-keyframes spinner-border{to{-webkit-transform:rotate(360deg);transform:rotate(360deg)}}@keyframes spinner-border{to{-webkit-transform:rotate(360deg);transform:rotate(360deg)}}@-webkit-keyframes spinner-grow{0%{-webkit-transform:scale(0);transform:scale(0)}50%{opacity:1;-webkit-transform:none;transform:none}}@keyframes spinner-grow{0%{-webkit-transform:scale(0);transform:scale(0)}50%{opacity:1;-webkit-transform:none;transform:none}}.mb-0{margin-bottom:0!important}.font-weight-bold{font-weight:700!important}</style>
+<style>/*!
+ * @package   yii2-grid
+ * @author    Kartik Visweswaran <kartikv2@gmail.com>
+ * @copyright Copyright &copy; Kartik Visweswaran, Krajee.com, 2014 - 2023
+ * @version   3.5.3
+ *
+ * Yii2 Gridview widget styling and enhancements for Bootstrap.
+ *
+ */.kv-grid-container{position:relative}.kv-align-center{text-align:center}.kv-align-middle{vertical-align:middle!important}@media screen and (max-width:480px){.kv-table-wrap tr>td:first-child{border-top:3px double #ccc;margin-top:10px}}@media (max-width:768px){.hide-resize .rc-handle-container{overflow:hidden}}</style>
+<style>/*!
+ * @package   yii2-dialog
+ * @author    Kartik Visweswaran <kartikv2@gmail.com>
+ * @copyright Copyright &copy; Kartik Visweswaran, Krajee.com, 2014 - 2021
+ * @version   1.0.6
+ *
+ * Bootstrap 4.x styling for bootstrap-dialog plugin.
+ *
+ * For more JQuery plugins visit http://plugins.krajee.com
+ * For more Yii related demos visit http://demos.krajee.com
+ */@-moz-keyframes spin{0%{-moz-transform:rotate(0)}100%{-moz-transform:rotate(359deg)}}@-webkit-keyframes spin{0%{-webkit-transform:rotate(0)}100%{-webkit-transform:rotate(359deg)}}@-o-keyframes spin{0%{-o-transform:rotate(0)}100%{-o-transform:rotate(359deg)}}@-ms-keyframes spin{0%{-ms-transform:rotate(0)}100%{-ms-transform:rotate(359deg)}}@keyframes spin{0%{transform:rotate(0)}100%{transform:rotate(359deg)}}</style>
+<style>.rc-handle-container{position:relative}.rc-handle{position:absolute;width:7px;cursor:col-resize;margin-left:-3px;z-index:2}</style>
+<style>/*!
+ * Font Awesome Free 5.15.1 by @fontawesome - https://fontawesome.com
+ * License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License)
+ */@-webkit-keyframes fa-spin{0%{-webkit-transform:rotate(0deg);transform:rotate(0deg)}to{-webkit-transform:rotate(1turn);transform:rotate(1turn)}}@keyframes fa-spin{0%{-webkit-transform:rotate(0deg);transform:rotate(0deg)}to{-webkit-transform:rotate(1turn);transform:rotate(1turn)}}</style>
+<style>/*!
+ *  Font Awesome 4.7.0 by @davegandy - http://fontawesome.io - @fontawesome
+ *  License - http://fontawesome.io/license (Font: SIL OFL 1.1, CSS: MIT License)
+ */@-webkit-keyframes fa-spin{0%{-webkit-transform:rotate(0deg);transform:rotate(0deg)}100%{-webkit-transform:rotate(359deg);transform:rotate(359deg)}}@keyframes fa-spin{0%{-webkit-transform:rotate(0deg);transform:rotate(0deg)}100%{-webkit-transform:rotate(359deg);transform:rotate(359deg)}}</style>
+<style>.ml-auto{margin-left:auto!important}</style>
+<style>/*!
+   * Bootstrap Datetime Picker v4.17.49
+   * Copyright 2015-2020 Jonathan Peterson
+   * Licensed under MIT (https://github.com/Eonasdan/bootstrap-datetimepicker/blob/master/LICENSE)
+   */</style>
+<style>html,body{height:100%;overflow-x:hidden}.footer{height:60px;background-color:var(--light);padding-top:20px}.tab-content{border-bottom:1px solid var(--light);border-left:1px solid var(--light);border-right:1px solid var(--light);border-top:1px solid transparent}.grade-container.active{display:block}.container{min-height:555px;padding-bottom:30px}body{background-color:var(--light)}#content-main .site-index{overflow:visible}@media (min-width:576px){.body-content{padding-left:15px;padding-right:15px}}@media screen and (max-width:480px){.kv-table-wrap th,.kv-table-wrap td{display:block;width:100%!important;text-align:center;font-size:1em!important}}</style>
+<style>details summary::-webkit-details-marker{display:none}#wrapper{position:relative}#content-main{position:relative;width:100%;min-height:530px}ul li a.active{font-weight:bold}</style>
+<style>#content-main{background:var(--light)}.container{background-color:var(--white)}#wrapper{background:var(--light)}.content .nav-tabs>li{font-size:14px}body{color:var(--dark);font-size:16px;background:var(--light) none repeat scroll 0 0}.nav>li>a{line-height:inherit;vertical-align:middle}.dropdown-menu{font-size:14px;list-style:outside none none;text-align:left}.nav-tabs>li>a{border-radius:4px 4px 0 0;line-height:1.42857;margin-right:2px}.content .nav-tabs li:last-child{margin-bottom:8px}.content{padding-bottom:30px;padding-top:30px}.content .nav-tabs>li{background:transparent;border:none;padding:0;margin:0}.content .nav-tabs>li,.content .nav-tabs>li:active{border-right:0;-webkit-box-shadow:none;box-shadow:none}.footer{border-top:none}.wrapper-inner{width:100%}.footer p{text-align:center;font-size:16px}.nav>li{display:block!important}#grade-tabs-0>li>a{font-size:13px}#grade-tabs-0>li>a{padding:10px}</style>
+<style>nav.portal-navbar{min-height:0;padding-bottom:0}nav.portal-navbar a{font-weight:bold;font-size:20px!important;text-decoration:underline;color:var(--dark)!important}nav.portal-navbar a:hover{text-decoration:none}@media (min-width:768px){a.li-like-padding{padding-top:22px}}nav.navbar.portal-navbar{margin-bottom:0}nav.portal-navbar .collapse-border{border-top:2px var(--light) solid!important}.nav-bar-background-color{border:none;background-color:var(--light)!important}</style>
+<style>/*!
+ * @copyright Copyright &copy; Kartik Visweswaran, Krajee.com, 2015 - 2023
+ * @package yii2-widgets
+ * @subpackage yii2-widget-activeform
+ * @version 1.6.4
+ *
+ * Active Form Styling for Bootstrap 3.x & Bootstrap 4.x
+ * Built for Yii Framework 2.0
+ * For more Yii related demos visit http://demos.krajee.com
+ */.has-success.highlight-addon .input-group-btn .btn:not(:disabled):not(.disabled),.has-success.highlight-addon .input-group-btn .btn:not(:disabled):not(.disabled):hover{color:#fff;background-color:#449d44;border-color:#398439}.has-error.highlight-addon .input-group-btn .btn:not(:disabled):not(.disabled),.has-error.highlight-addon .input-group-btn .btn:not(:disabled):not(.disabled):hover{color:#fff;background-color:#c9302c;border-color:#ac2925}.kv-form-bs4 .has-success.highlight-addon .input-group .btn:not(:disabled):not(.disabled){color:#fff;background-color:#28a745;border-color:#28a745}.kv-form-bs4 .has-success.highlight-addon .input-group .btn:not(:disabled):not(.disabled):hover{color:#fff;background-color:#218838;border-color:#1e7e34}.kv-form-bs4 .has-success.highlight-addon .input-group .btn:not(:disabled):not(.disabled):focus{box-shadow:0 0 0 .2rem rgba(40,167,69,.5)}.kv-form-bs4 .has-error.highlight-addon .input-group .btn:not(:disabled):not(.disabled){color:#fff;background-color:#dc3545;border-color:#dc3545}.kv-form-bs4 .has-error.highlight-addon .input-group .btn:not(:disabled):not(.disabled):hover{color:#fff;background-color:#c82333;border-color:#bd2130}.kv-form-bs4 .has-error.highlight-addon .input-group .btn:not(:disabled):not(.disabled):focus{box-shadow:0 0 0 .2rem rgba(220,53,69,.5)}.form-floating>.form-control:not(:placeholder-shown)~label.has-star::after{content:none;margin-left:none}</style>
+<meta name=csrf-param content=_csrf>
+<meta name=csrf-token content="A6mlCDcPxwY9KegTGP87rzdKjMhrwBnwJFnguOEN6Q1amOZmTjeuU1ZkvGF1jxbFBi2hqV-pc8NiHYbgkXzcag==">
+<style>@keyframes blink{from,to{border-right-color:black}50%{border-right-color:transparent}}@-webkit-keyframes blink{from,to{border-right-color:black}50%{border-right-color:transparent}}</style><style>@keyframes blink{from,to{border-right-color:black}50%{border-right-color:transparent}}@-webkit-keyframes blink{from,to{border-right-color:black}50%{border-right-color:transparent}}</style><meta name=referrer content=no-referrer><style>.sf-hidden{display:none!important}</style><link rel=canonical href=https://oleghabumich-hue.github.io/student-portalcsu/><meta http-equiv=content-security-policy content="default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:; form-action 'none'; base-uri 'none';"></head>
+<body><noscript></noscript>
+ <div class="d-none sf-hidden">
+ </div>
+ 
+ 
+ <nav class="navbar navbar-light portal-navbar container nav-bar-background-color navbar-expand-md">
+ 
+ 
+ <a class="navbar-brand li-like-padding" href="https://lk.csu.ru/student/index?_referrer=%2Fstudent%2Fgrade">На главную</a> 
+ <button type=button class="navbar-toggler sf-hidden" data-toggle=collapse data-target=#user-tabs aria-controls=user-tabs aria-expanded=false>
+ 
+ </button>
+ <div class="collapse navbar-collapse collapse-border" id=user-tabs>
+ <ul class="nav navbar-nav ml-auto">
+ <li class=nav-item>
+ <a class=nav-link href="https://lk.csu.ru/?_referrer=%2Fstudent%2Fgrade">Ермолаев Александр Андреевич</a> </li>
+ <li class="nav-item dropdown-divider"></li>
+ 
+ <li class="nav-item dropdown">
+ <a class="dropdown-toggle nav-bar-background-color nav-link" href=# role=button aria-haspopup=true aria-expanded=false data-toggle=dropdown>Язык</a>
+ <ul class="dropdown-menu nav-bar-background-color sf-hidden">
+ 
+ </ul>
+ </li>
+ <li class="nav-item  dropdown-divider"></li>
+ 
+ <li class="nav-item dropdown">
+ <a class="dropdown-toggle nav-bar-background-color nav-link" href=# role=button aria-haspopup=true aria-expanded=false data-toggle=dropdown>Настройки</a>
+ <ul class="dropdown-menu nav-bar-background-color sf-hidden">
+ 
+ </ul>
+ </li>
+ <li class="nav-item dropdown-divider"></li>
+ 
+ <li class=nav-item>
+ <a class=nav-link href="https://lk.csu.ru/user/sign-in/logout?_referrer=%2Fstudent%2Fgrade">Выход</a> </li>
+ </ul>
+ </div>
+ </nav>
+ 
+ 
+<div id=wrapper>
+ <div class=content id=content-main>
+ <div class=container>
+ <div class="site-index content">
+ <div class=body-content>
+ 
+ 
+ 
+<div class=site-index id=grade-main-page>
+ <div class=body-content>
+ </div>
+ <div class=body-content>
+ <h3>
+ Сведения об успеваемости
+ </h3>
+ <div class=grade-widget>
+ <div class=grade-header>
+ <h4 class=block-header-title><strong>Специальность:</strong> Экономика</h4>
+ <br>
+ </div>
+ <div class=grade-body>
+ <div id=gc-0 class="grade-container active">
+ <ul id=grade-tabs-0 class="nav nav-tabs">
+ <li class=nav-item>
+ <a class="nav-link active" data-toggle=tab href=#tab-0-0>Первый семестр</a>
+ </li>
+ <li class=nav-item>
+ <a class=nav-link data-toggle=tab href=#tab-0-1>Второй семестр</a>
+ </li>
+ <li class=nav-item>
+ <a class=nav-link data-toggle=tab href=#tab-0-2>Третий семестр</a>
+ </li>
+ <li class=nav-item>
+ <a class=nav-link data-toggle=tab href=#tab-0-3>Четвертый семестр</a>
+ </li>
+ <li class=nav-item>
+ <a class=nav-link data-toggle=tab href=#tab-0-4>Пятый семестр</a>
+ </li>
+ <li class=nav-item>
+ <a class=nav-link data-toggle=tab href=#tab-0-5>Шестой семестр</a>
+ </li>
+ <li class=nav-item>
+ <a class=nav-link data-toggle=tab href=#tab-0-6>Седьмой семестр</a>
+ </li>
+ <li class=nav-item>
+ <a class=nav-link data-toggle=tab href=#tab-0-7>Восьмой семестр</a>
+ </li>
+ </ul>
+ <div id=tab-content-0 class=tab-content style=border:0>
+ <div id=tab-0-0 class="tab-pane fade in active show">
+ 
+ <div id=w0 class="grid-view is-bs4 kv-grid-bs4 hide-resize" data-krajee-grid=kvGridInit_1d3eca75 data-krajee-ps=ps_w0_container><div class=rc-handle-container style=width:1050px><div class=rc-handle style=left:50.2666px;height:34.9333px></div><div class=rc-handle style=left:531.1px;height:34.9333px></div><div class=rc-handle style=left:772.25px;height:34.9333px></div><div class=rc-handle style=left:868.783px;height:34.9333px></div><div class=rc-handle style=left:905.883px;height:34.9333px></div><div class=rc-handle style=left:957.1px;height:34.9333px></div></div><div class=rc-handle-container style=width:1050px><div class=rc-handle style=left:50.3333px;height:35.1px></div><div class=rc-handle style=left:530.05px;height:35.1px></div><div class=rc-handle style=left:771.017px;height:35.1px></div><div class=rc-handle style=left:867.567px;height:35.1px></div><div class=rc-handle style=left:905.017px;height:35.1px></div><div class=rc-handle style=left:956.583px;height:35.1px></div></div><div id=w0-container class="table-responsive kv-grid-container"><table id=grade_table-1 class="table-sm mb-0 kv-grid-table table table-hover table-bordered kv-table-wrap"><thead class="thead-light w0">
+<tr><th class="kv-align-center kv-align-middle" style=width:4.75% data-col-seq=0>#<th data-col-seq=1 style=width:45.71%>Предмет<th data-col-seq=2 style=width:22.96%>Вид контроля<th data-col-seq=3 style=width:9.2%>Оценка<th data-col-seq=4 style=width:3.57%>ЗЕТ<th data-col-seq=5 style=width:4.91%>Часы<th data-col-seq=6 style=width:8.85%>Дата</tr>
+</thead>
+<tbody>
+<tr class="font-weight-bold w0" data-key=0><td class="kv-align-center kv-align-middle w0" style=width:50px data-col-seq=0>1<td class=w0 data-col-seq=1>Безопасность жизнедеятельности<td class=w0 data-col-seq=2>Зачет<td class=w0 data-col-seq=3>Зачтено<td class=w0 data-col-seq=4>3<td class=w0 data-col-seq=5>108<td class=w0 data-col-seq=6>24.12.2026</tr>
+<tr class="font-weight-bold w0" data-key=1><td class="kv-align-center kv-align-middle w0" style=width:50px data-col-seq=0>2<td class=w0 data-col-seq=1>Введение в специальность<td class=w0 data-col-seq=2>Экзамен<td class=w0 data-col-seq=3><td class=w0 data-col-seq=4>5<td class=w0 data-col-seq=5>180<td class=w0 data-col-seq=6></tr>
+<tr class="font-weight-bold w0" data-key=2><td class="kv-align-center kv-align-middle w0" style=width:50px data-col-seq=0>3<td class=w0 data-col-seq=1>Иностранный язык<td class=w0 data-col-seq=2>Зачет<td class=w0 data-col-seq=3>Зачтено<td class=w0 data-col-seq=4>2<td class=w0 data-col-seq=5>72<td class=w0 data-col-seq=6>29.12.2026</tr>
+<tr class="font-weight-bold w0" data-key=3><td class="kv-align-center kv-align-middle w0" style=width:50px data-col-seq=0>4<td class=w0 data-col-seq=1>История России<td class=w0 data-col-seq=2>Зачет<td class=w0 data-col-seq=3>Зачтено<td class=w0 data-col-seq=4>2<td class=w0 data-col-seq=5>72<td class=w0 data-col-seq=6>25.12.2026</tr>
+<tr class="font-weight-bold w0" data-key=4><td class="kv-align-center kv-align-middle w0" style=width:50px data-col-seq=0>5<td class=w0 data-col-seq=1>Математика<td class=w0 data-col-seq=2>Экзамен<td class=w0 data-col-seq=3><td class=w0 data-col-seq=4>5<td class=w0 data-col-seq=5>180<td class=w0 data-col-seq=6></tr>
+<tr class="font-weight-bold w0" data-key=5><td class="kv-align-center kv-align-middle w0" style=width:50px data-col-seq=0>6<td class=w0 data-col-seq=1>Основы российской государственности<td class=w0 data-col-seq=2>Дифференцированный зачет<td class=w0 data-col-seq=3>Зачетно/хор.<td class=w0 data-col-seq=4>2<td class=w0 data-col-seq=5>72<td class=w0 data-col-seq=6>25.12.2026</tr>
+<tr class="font-weight-bold w0" data-key=6><td class="kv-align-center kv-align-middle w0" style=width:50px data-col-seq=0>7<td class=w0 data-col-seq=1>Русский язык и культура речи<td class=w0 data-col-seq=2>Зачет<td class=w0 data-col-seq=3>Зачтено<td class=w0 data-col-seq=4>2<td class=w0 data-col-seq=5>72<td class=w0 data-col-seq=6>29.12.2026</tr>
+<tr class="font-weight-bold w0" data-key=7><td class="kv-align-center kv-align-middle w0" style=width:50px data-col-seq=0>8<td class=w0 data-col-seq=1>Современные технологии поиска и обработки информации<td class=w0 data-col-seq=2>Зачет<td class=w0 data-col-seq=3>Зачтено<td class=w0 data-col-seq=4>3<td class=w0 data-col-seq=5>108<td class=w0 data-col-seq=6>29.12.2026</tr>
+<tr class="font-weight-bold w0" data-key=8><td class="kv-align-center kv-align-middle w0" style=width:50px data-col-seq=0>9<td class=w0 data-col-seq=1>Физическая культура и спорт<td class=w0 data-col-seq=2>Зачет<td class=w0 data-col-seq=3>Зачтено<td class=w0 data-col-seq=4>1<td class=w0 data-col-seq=5>36<td class=w0 data-col-seq=6>21.12.2026</tr>
+<tr class="font-weight-bold w0" data-key=9><td class="kv-align-center kv-align-middle w0" style=width:50px data-col-seq=0>10<td class=w0 data-col-seq=1>Экономическая теория<td class=w0 data-col-seq=2>Экзамен<td class=w0 data-col-seq=3><td class=w0 data-col-seq=4>5<td class=w0 data-col-seq=5>180<td class=w0 data-col-seq=6></tr>
+</table></div></div> </div>
+ <div id=tab-0-1 class="tab-pane fade in sf-hidden">
+ 
+ </div>
+ <div id=tab-0-2 class="tab-pane fade in sf-hidden">
+ 
+ </div>
+ <div id=tab-0-3 class="tab-pane fade in sf-hidden">
+ 
+ </div>
+ <div id=tab-0-4 class="tab-pane fade in sf-hidden">
+ 
+ </div>
+ <div id=tab-0-5 class="tab-pane fade in sf-hidden">
+ 
+ </div>
+ <div id=tab-0-6 class="tab-pane fade in sf-hidden">
+ 
+ </div>
+ <div id=tab-0-7 class="tab-pane fade in sf-hidden">
+ 
+ </div>
+ </div>
+ </div>
+ </div>
+</div> </div>
+</div> </div>
+ </div>
+ </div>
+ </div>
+</div>
+<footer class=footer>
+ <div class=wrapper-inner>
+ <div class=col-12>
+ <p>
+ </p>
+ </div>
+ </div>
+</footer>
+ <script></script>
+<script></script>
+<script></script>
+<script></script>
+<script></script>
+<script></script>
+<script></script>
+<script></script>
+<script></script>
+<!--[if lt IE 9]>
+<script src="/assets/70f4fcb8/dist/html5shiv.min.js"></script>
+<![endif]-->
+<script></script>
+<script></script>
+<script></script>
+<script></script>
+<script></script>
+<script></script>
+<script></script>
+<script></script>
+<script></script>
+<script></script>
+<script></script>
+<script></script>
+<script></script>
